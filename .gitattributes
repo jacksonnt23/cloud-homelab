@@ -1,0 +1,27 @@
+* text=auto
+
+# Shell scripts must keep LF for Linux and Cloud Shell
+*.sh text eol=lf
+*.bash text eol=lf
+
+# PowerShell scripts
+*.ps1 text eol=crlf
+
+# Text files
+*.md text
+*.txt text
+*.yml text
+*.yaml text
+*.json text
+*.sql text
+*.html text
+*.css text
+*.js text
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.webp binary
