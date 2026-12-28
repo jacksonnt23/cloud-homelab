@@ -1,4 +1,4 @@
-# Tabla de rutas y gateway (tarea 1-1)
+# Tabla de rutas y gateway (tarea 1-2)
 
 Al listar las rutas IPv4 con el comando:
 
